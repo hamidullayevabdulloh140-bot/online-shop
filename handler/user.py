@@ -2,12 +2,11 @@ from aiogram.types import Message, ReplyKeyboardMarkup, ReplyKeyboardRemove
 from aiogram import Router, F
 from aiogram.filters import CommandStart
 from aiogram.fsm.context import FSMContext
-
-
+from filter import validate_fullname, validate_phone
 from states import Register
 from buttons import REG_TEXT
 from buttons import Register_kb, phone_kb
-from filters import validate_fullname, validate_phone
+
 user_router = Router()
 
 @user_router.message(CommandStart())
@@ -44,7 +43,7 @@ async def get_phone(message: Message, state: FSMContext):
         else:
             await message.answer("Iltimos, telefon raqamingizni to'g'ri formatda kiriting!")
 
-    
-    await state.update_data(phone=phone)
-    await message.answer("Ro'yxatdan o'tish muvaffaqiyatli yakunlandi!", reply_markup=ReplyKeyboardRemove())
-    await state.clear()
+    if phone:
+        await state.update_data(phone=phone)
+        await message.answer("Ro'yxatdan o'tish muvaffaqiyatli yakunlandi!", reply_markup=ReplyKeyboardRemove())
+
