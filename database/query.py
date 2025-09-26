@@ -33,5 +33,3 @@ def create_table():
     with get_connect() as db:
         with db.cursor() as dbc:
             dbc.execute(sql)
-
-create_table()

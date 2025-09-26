@@ -1,14 +1,16 @@
 REG_TEXT = """🚗 Salom! Online Car Rental botiga xush kelibsiz!
-        Bu bot orqali siz qulay va tez avtomobillarni ko‘rib chiqishingiz mumkin.
+Bu bot orqali siz qulay va tez avtomobillarni ko‘rib chiqishingiz mumkin.
 
-        📌 Bizning xizmatlarimiz:
-        - Turli brend va modellarda avtomobillar
-        - Arzon va raqobatbardosh narxlar
-        - Onlayn avtomobillar ro‘yxati
+📌 Bizning xizmatlarimiz:
+- Turli brend va modellarda avtomobillar
+- Arzon va raqobatbardosh narxlar
+- Onlayn avtomobillar ro‘yxati
 
-        Boshlash uchun quyidagilarni sinab ko‘ring:
-        /cars - Mavjud avtomobillar ro‘yxati
-        /help - Yordam
+⚠️ Diqqat! Botning barcha funksiyalaridan foydalanish uchun avval ro‘yxatdan o‘tishingiz kerak.
 
-        Har qanday savol uchun yozing, yordam beramiz!
-        """
+Boshlash uchun quyidagilarni sinab ko‘ring:
+/cars - Mavjud avtomobillar ro‘yxati
+/help - Yordam
+
+Har qanday savol uchun yozing, yordam beramiz!
+"""
