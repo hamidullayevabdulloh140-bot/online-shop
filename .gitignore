@@ -1,0 +1,49 @@
+# OS fayllari
+.DS_Store
+Thumbs.db
+
+# Log fayllar
+*.log
+
+# Node.js (agar ishlatayotgan bo‘lsangiz)
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log/
+package-lock.json
+.pnpm-debug.log*
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+env/
+venv/
+*.egg-info/
+
+# VSCode
+.vscode/
+
+# JetBrains (IntelliJ, PyCharm, WebStorm)
+.idea/
+
+# build fayllar
+dist/
+build/
+
+# Cache fayllar
+.cache/
+*.tmp
+*.swp
+
+# Linux / Unix fayllar
+*~
+*.bak
+
+# .env fayl
+.env
+.env.*
+
+# Gitning o‘ziga xos fayllari
+.git/
